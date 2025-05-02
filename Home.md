@@ -27,15 +27,17 @@ In this workshop, you will design and implement a 2-layer controller prototype f
 
 # Table of Contents
 
-1. [Introduction](#Introduction)
-2. [System Design](#System-Design)
-3. [Activity Diagram](#activity-diagram)
-4. [Controller-Peripheral Architecture](#controller-peripheral-architecture)
-5. [Implementation](#implementation)
-6. [Hardware Setup](#hardware-setup)
-7. [Software Implementation](#software-implementation)
-8. [IoT Dashboard Deployment](#iot-dashboard-deployment)
-9. [Testing and Results](#testing-and-results)
-10. [Team Contributions](#team-contributions)
-11. [Conclusion](#conclusion)
-12. [References](#references)
+## Table of Contents
+
+* [Introduction](#introduction)
+* [System Design](#system-design)
+* [Activity Diagram](#activity-diagram)
+* [Controller-Peripheral Architecture](#controller-peripheral-architecture)
+* [Implementation](#implementation)
+* [Hardware Setup](#hardware-setup)
+* [Software Implementation](#software-implementation)
+* [IoT Dashboard Deployment](#iot-dashboard-deployment)
+* [Testing and Results](#testing-and-results)
+* [Team Contributions](#team-contributions)
+* [Conclusion](#conclusion)
+* [References](#references)
