@@ -28,7 +28,7 @@ In this workshop, you will design and implement a 2-layer controller prototype f
 # Table of Contents
 
 1. [Introduction](#Introduction)
-2. [System Design](#system-design)
+2. [System Design](#System-Design)
 3. [Activity Diagram](#activity-diagram)
 4. [Controller-Peripheral Architecture](#controller-peripheral-architecture)
 5. [Implementation](#implementation)
