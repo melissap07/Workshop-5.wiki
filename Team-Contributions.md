@@ -1,7 +1,11 @@
-Member 1: Designed the peripheral code and hardware setup.
+Here are the contributions made for each member in this workshop.
+---
 
-Member 2: Implemented the controller logic and IoT integration.
+## **Team Contributions**
 
-Member 3: Created the ThingSpeak dashboard and documented the Wiki.
+| Member               | Key Contributions                                                                 |
+|-----------------------|----------------------------------------------------------------------------------|
+| **Juan Jose Cifuentes** | - Designed and implemented I2C communication between Arduino and ESP32<br>- Developed temperature sensor integration<br>- Configured ThingSpeak API and dashboard<br>- Conducted system testing | |
+| **Melissa Perez**      | - Programmed ESP32 controller logic (LED/Wi-Fi)<br>- Created documentation and video demonstration<br>- Conducted system testing |
 
-Member 4: Conducted testing and compiled results.
+---
