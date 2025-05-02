@@ -27,10 +27,10 @@ In this workshop, you will design and implement a 2-layer controller prototype f
 
 ## Table of Contents
 
-* [Introduction](#introduction)
-* [Controller–Peripheral Architecture](#controller–peripheral-architecture)
-* [Implementation Details](#implementation-details)
-* [Testing and Results](#testing-and-results)
-* [Team Contributions](#team-contributions)
-* [Conclusion](#conclusion)
-* [References](#references)
+* [Introduction](Introduction)
+* [Controller–Peripheral Architecture](Controller–peripheral-architecture)
+* [Implementation Details](Implementation-details)
+* [Testing and Results](Testing-and-results)
+* [Team Contributions](Team-contributions)
+* [Conclusion](Conclusion)
+* [References](References)
