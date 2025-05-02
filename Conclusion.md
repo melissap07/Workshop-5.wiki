@@ -1,0 +1,2 @@
+Conclusion
+The project successfully demonstrated a 2-layer controller system for temperature monitoring and IoT integration. The system met all requirements, including real-time data display, alerts, and historical tracking. Future improvements could include adding more sensors or expanding the dashboard features.
