@@ -25,18 +25,11 @@ In this workshop, you will design and implement a 2-layer controller prototype f
    A graph of historical temperature data over time to allow for analysis and tracking.
 
 
-# Table of Contents
-
 ## Table of Contents
 
 * [Introduction](#introduction)
-* [System Design](#system-design)
-* [Activity Diagram](#activity-diagram)
-* [Controller-Peripheral Architecture](#controller-peripheral-architecture)
-* [Implementation](#implementation)
-* [Hardware Setup](#hardware-setup)
-* [Software Implementation](#software-implementation)
-* [IoT Dashboard Deployment](#iot-dashboard-deployment)
+* [Controller–Peripheral Architecture](#controller–peripheral-architecture)
+* [Implementation Details](#implementation-details)
 * [Testing and Results](#testing-and-results)
 * [Team Contributions](#team-contributions)
 * [Conclusion](#conclusion)
