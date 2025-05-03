@@ -25,15 +25,15 @@ This project implements a **2-layer controller architecture** consisting of:
 ### **1. Peripheral Device (Arduino Nano)**  
 | **Role**            | **Key Responsibilities**                          | **Communication**       |  
 |----------------------|--------------------------------------------------|-------------------------|  
-| **Data Acquisition** | - Reads temperature from TMP36 sensor.           | **I2C (Slave Mode)**    |  
-|                      | - Sends data to ESP32 via I2C.                   |                         |  
+| **Data Acquisition** | - Reads temperature from TMP36 sensor.           | **Physical connection**  |  
+|                      | - Sends data to ESP32 via I2C.                   | **I2C (Slave Mode)**    |  
 
 ### **2. Controller Device (ESP32)**  
 | **Role**                     | **Key Responsibilities**                          | **Communication**       |  
 |-------------------------------|--------------------------------------------------|-------------------------|  
-| **Data Processing & IoT**     | - Receives temperature data via I2C (Master).    | **I2C (Master) + Wi-Fi**|  
-|                              | - Triggers LED if temperature > 30°C.            |                         |  
-|                              | - Publishes data to ThingSpeak via Wi-Fi.        |                         |  
+| **Data Processing & IoT**     | - Receives temperature data via I2C (Master).    | **I2C (Master)**  |  
+|                              | - Triggers LED if temperature > 30°C.            |  **Physical connection**  |  
+|                              | - Publishes data to ThingSpeak via Wi-Fi.        |   **Wi-Fi**  |  
 
 ---
 
