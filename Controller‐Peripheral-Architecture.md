@@ -52,7 +52,7 @@ This project implements a **2-layer controller architecture** consisting of:
 ### **Controller Setup (ESP32)**  
 | **Component**       | **Connection**               |  
 |----------------------|------------------------------|  
-| **LED Actuator**    | - `LED (+)` → `GPIO 2` (with resistor) |  
+| **LED Actuator**    | - `LED (+)` → `GPIO 2` (with 220ohm resistor) |  
 |                     | - `LED (-)` → `GND` |  
 | **Wi-Fi**          | - ESP32 connects to local network |  
 
