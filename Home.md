@@ -1,4 +1,4 @@
-Welcome to the Workshop-5 wiki. Here you will find all the documentation of the workshop #5.
+Welcome to the Workshop-5 wiki. Here you will find all the documentation related to it.
 
 ## Workshop: 2-Layer Controller Design and Implementation and IoT Ecosystem Integration
 
