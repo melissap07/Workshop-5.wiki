@@ -112,5 +112,6 @@ const char* server = "http://api.thingspeak.com/update";
 
 ### **Dashboard Features**
 
+As for our ThingSpeak dashboard, we set up a new channel with a single field, which was the temperature data in celsius. Then, we exported the API key and used it in our ESP32 code. The dashboard itself is shown below. As we can see, it simply plots the temperature data it has received against the time the data was received, successfully meeting the requirements of this workshop.
 
-*(Replace with your actual dashboard screenshot)*
+![imagen](https://github.com/user-attachments/assets/c23b4527-e4a7-494f-899b-8a304a7d52dc)
